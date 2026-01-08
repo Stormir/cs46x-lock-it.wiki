@@ -1,7 +1,7 @@
-# Wiki overview 
+# Wiki overview
 TESTTTT IGNORE
 
-1. Project Overview & Goals
+1. [Project Overview & Goals](#Project-Overview-&-Goals)
 1. [Team Standards for Development](https://github.com/frostel-osu/cs46x-glimmr/wiki/Team-Standards-for-Development)
 1. [Scope & Requirements](https://github.com/frostel-osu/cs46x-glimmr/wiki/Scope-and-Requirements)
 1. [System Design](https://github.com/frostel-osu/cs46x-glimmr/wiki/System-Design)

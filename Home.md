@@ -8,8 +8,8 @@ TESTTTT IGNORE
 1. [Developer set up & project Conventions](https://github.com/frostel-osu/cs46x-glimmr/wiki/Developer-set-up-&-project-Conventions)
 1. [Decision log](https://github.com/frostel-osu/cs46x-glimmr/wiki/Decision-log)
 1. [Release Plan & Notes](https://github.com/frostel-osu/cs46x-glimmr/wiki/Release-Plan-&-Notes)
-1. [Reflection and future work](https://github.com/frostel-osu/cs46x-glimmr/wiki/Reflection-and-future-work)
 1. [User Guide](https://github.com/frostel-osu/cs46x-glimmr/wiki/User-Guide)
+1. [Reflection and future work](https://github.com/frostel-osu/cs46x-glimmr/wiki/Reflection-and-future-work)
 1. [FAQ](https://github.com/frostel-osu/cs46x-glimmr/wiki/FAQ)
 
 

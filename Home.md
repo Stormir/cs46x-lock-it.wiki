@@ -1,5 +1,6 @@
+<img width="366" height="157" alt="Image" src="https://github.com/user-attachments/assets/ab854c84-37ad-4976-9698-71543e496ed4" />
 
-# Wiki overview
+
 1. [Project Overview & Goals](#project-overview-and-goals)
 1. [Team Standards for Development](https://github.com/frostel-osu/cs46x-glimmr/wiki/Team-Standards-for-Development)
 1. [Scope & Requirements](https://github.com/frostel-osu/cs46x-glimmr/wiki/Scope-and-Requirements)

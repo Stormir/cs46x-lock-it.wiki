@@ -1,4 +1,4 @@
-![glimmrlogo](https://drive.google.com/file/d/1PVR_VlOwLlkgtENwSbvuhVZ4kd2Z4PnR/view?usp=sharing)
+
 # Wiki overview
 1. [Project Overview & Goals](#project-overview-and-goals)
 1. [Team Standards for Development](https://github.com/frostel-osu/cs46x-glimmr/wiki/Team-Standards-for-Development)

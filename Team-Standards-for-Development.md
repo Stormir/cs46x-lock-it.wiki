@@ -9,25 +9,24 @@
 
 # Communication Standards
 
-## 1. Documenting Your Project
+## Documenting Your Project
 1. All communication (designs, notes, and decisions) will be stored in the GitHub wiki and the shared project folder.
 
-## 2. Synchronous Communication
+## Synchronous Communication
 1. Primary tool: Microsoft Teams.
 2. Teams will be used for messaging, quick updates, and weekly standups.
 3. Team members are expected to be responsive when online. Responses should generally occur within one week; failure to do so may risk removal from the team.
 
-## 3. Asynchronous Communication (Email, etc.)
+## Asynchronous Communication (Email, etc.)
 1. Email will serve as a backup method for updates or formal communication.
 2. Teams will be primarily used for asynchronous communication.
 3. Responses are expected within 48 hours.
 
-## 4. Team Meetings
+## Team Meetings
 1. A weekly standup (15–20 minutes) will be held in Microsoft Teams (video or chat) on Wednesdays at 5:00 PM, focused on blockers, priorities, and quick status updates.
 2. Additional meetings will be scheduled as needed for design or technical discussions.
 3. A Teams thread will be used at the beginning of each week to assign tasks and set due dates.
 
-# Conflict Management
 ## What will you do if there is disagreement on how to proceed?
 Conflicts could be first accessed one-to-one, with constructive communication
 Group consensus will be sought when decisions affect the project direction

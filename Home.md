@@ -73,7 +73,7 @@ Together, these features create a platform where users feel secure, empowered, a
 - linkedIn: Link Here
 
 
-## Yuritzia Peraza
+### Yuritzia Peraza
 - Email:
 - github:
 - linkedIn:

@@ -7,7 +7,6 @@
 1. [Branching & Release](#branch)
 1. [CI/CD](#cicd)
 
-
 # Communication Standards
 
 ## 1. Documenting Your Project

@@ -33,8 +33,7 @@ Group consensus will be sought when decisions affect the project direction
 Responsible party may act as mediator (e.g., project manager, team lead)
 Personal conflicts should be handled offline with active listening and respect.
 
-# Work Quality
-tools? tests? linting? PRs? Pair-programming?
+## Work Quality: tools? tests? linting? PRs? Pair-programming?
 All major features must include tests before merging.
 Linting and style guidelines could be enforced with automatic checks
 Code reviews could be required for quality and knowledge sharing.

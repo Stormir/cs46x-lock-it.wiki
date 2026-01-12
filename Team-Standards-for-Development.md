@@ -9,8 +9,6 @@
 
 
 # Communication Standards
-As of September 2025
-
 
 ## 1. Documenting Your Project
 1. All communication (designs, notes, and decisions) will be stored in the GitHub wiki and the shared project folder.

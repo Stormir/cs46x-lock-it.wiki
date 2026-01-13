@@ -1,17 +1,14 @@
 1. [System Components](#system-components)
-1. User Flow
+1. [User Flow](#user-flow)
 
 ***
 
 # System Components
-
-# KAYE PUT THE PHOTO HERE
 Glimmr is intended to be implemented as both a PWA (Progressive Web Application) and Mobile application using a client back end model. The front end will handle all user interactions while back end services are provided by Supabase. Our system will be composed of several parts:
 - Frontend (Client)
 - Authentication & Authorization
 - Database
 - Media Storage
-
 
 ## Main Components
 
@@ -49,10 +46,11 @@ Glimmr is intended to be implemented as both a PWA (Progressive Web Application)
 - Technologies: GitHub Pages (frontend), Supabase (backend services, DB, storage)  
 - Responsibilities: Deployment and hosting platform  
 - Interactions: n/a
+
 # User Flow
 
-## ADD IMAGE HERE
-
+<img width="914" height="492" alt="image" src="https://github.com/user-attachments/assets/ee76324b-1926-4068-b8d2-d6669b6947cc" />
+<br> Fig 1.User Story Map by Ellie Frost, Fall 2025
 
 ### Manage  Your Account
 Goal: identity, session, settings, verification, subscription, deletion.
@@ -79,9 +77,3 @@ Goal: community guidelines, reporting, resources, and feedback.
 - Community: static content + Report entry point.
 - Report/Feedback: validated forms insert into Supabase tables.
 - Resources: curated list of articles/links + optional searchable list; Article page reads content or links out.
-
-### Developer Setup & Project Conventions
-Step-by-step: how to get the code, set it up, run it, and where things live in the repo. Reduces setup time for new contributors and TAs and avoids “works on my machine.”
-
-
-COMING SOON

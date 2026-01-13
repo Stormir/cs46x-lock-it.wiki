@@ -48,6 +48,10 @@ Glimmr is intended to be implemented as both a PWA (Progressive Web Application)
 - Interactions: n/a
 
 # User Flow
+
+<img width="914" height="492" alt="image" src="https://github.com/user-attachments/assets/ee76324b-1926-4068-b8d2-d6669b6947cc" />
+<br> Fig 1.User Story Map by Ellie Frost, Fall 2025
+
 ### Manage  Your Account
 Goal: identity, session, settings, verification, subscription, deletion.
 - Flow: Landing -> Sign In/Register -> Supabase Auth issues session -> `useSession()` gates UI (Landing vs Home).

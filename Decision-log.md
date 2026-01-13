@@ -1,4 +1,4 @@
-<h3>Scenario 1: Should we transition our application to a Mobile application or remain a PWA (Progressive Web Application)?</h3>
+<h3>D1: Should we transition our application to a Mobile application or remain a PWA (Progressive Web Application)?</h3>
 <p><strong>Date and Owner:</strong> Glimmr Team, November 2025</p>
 
 <table>

@@ -13,3 +13,9 @@ Contributors should create a contributor branch
 
 ## Setting up your Environment
 COMING SOON 
+
+## Expected Repository Setup
+COMING SOON
+
+## How to Run the Project
+COMING SOON

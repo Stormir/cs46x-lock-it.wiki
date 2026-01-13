@@ -5,26 +5,26 @@
 1. [How to block a user](#How-to-block-a-user)
 
 
-# Account
+## Account
 COMING SOON
 
-## How to set up an account
+### How to set up an account
 COMING SOON
 
 
-## How to verify an account
+### How to verify an account
 COMING SOON 
 
-# Safety
+## Safety
 COMING SOON 
 
-## How to set up Date Tracking
+### How to set up Date Tracking
 COMING SOON
 
 
-## How to report a User
+### How to report a User
 COMING SOON
 
 
-## How to Block a User
+### How to Block a User
 COMING SOON

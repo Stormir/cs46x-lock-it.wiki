@@ -74,9 +74,9 @@ Together, these features create a platform where users feel secure, empowered, a
 
 
 ### Yuritzia Peraza
-- Email:
-- github:
-- linkedIn:
+- Email: perazaortega1979@gmail.com
+- github: perazay
+- linkedIn: www.linkedin.com/in/perazay
 
 
 ### Stormi Rhodes

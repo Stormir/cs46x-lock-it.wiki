@@ -6,7 +6,7 @@
     <td><strong>Options:</strong></td>
     <td>
       <ol>
-        <li>PWA<li>
+        <li>PWA</li>
         <li>Mobile App</li>
       </ol>
     </td>
@@ -18,5 +18,31 @@
   <tr>
     <td><strong>Why:</strong></td>
     <td>While most popularized dating applications, such as Tindr and Bumble, are mobile based, we want to ensure that our platform remains familiarized and easily accessible across all platforms. Our team will prioritize our PWA model and intend to build an accompanying mobile application. </td>
+  </tr>
+</table>
+
+<h3>D2: Sprint 1 WireFrames: Mobile vs PWA Prototype </h3>
+Context: During our first phase one, C. Kaye Dela Chica was in charge of developing a low-fidelity prototype of a mobile and desktop design. During our 1/25/26 meeting, our team had discussed how to expedite and center our focus on designs. 
+<p><strong>Date and Owner:</strong> Glimmr Team, November 2025</p>
+
+<table>
+  <tr>
+    <td><strong>Options:</strong></td>
+    <td>
+      <ol>
+        <li>Continue making a low fidelity design for both</li>
+        <li>Shift focus onto prioritizing a Mobile App wire frame</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Decision:</strong></td>
+    <td>Option 2, shift focus on Mobile App
+  </tr>
+  <tr>
+    <td><strong>Why:</strong></td>
+    <td>We decided to focus on creating a mobile app wireframe only, rather than designing both a mobile and desktop version, in order to better manage our time and workload. As a group, we are currently balancing multiple courses while also working full time, so narrowing our scope allows us to work more efficiently without sacrificing the quality of our design.
+
+<br> Per our meeting on 1/21/26, we agreed that focusing on a single platform enables us to produce a wireframe more quickly, which is important for keeping the overall project moving forward. A mobile-only wireframe still allows us to communicate the core functionality and user flow of the application, while avoiding the additional time and effort required to design and maintain two separate interfaces. </td>
   </tr>
 </table>

@@ -52,25 +52,49 @@ Context: During our first phase one, C. Kaye Dela Chica was in charge of develop
 <h3>D3:Team Dynamic - The next steps</h3>
 Context: Due to some conflicts with alignment and vision, our team had a brief meeting regarding expectations for dynamics. 
 <p><strong>Date and Owner:</strong> Glimmr Team, January 25, 2026</p>
-
 <table>
   <tr>
     <td><strong>Options:</strong></td>
     <td>
       <ol>
-        <li>Continue making a low fidelity design for both</li>
-        <li>Shift focus onto prioritizing a Mobile App wire frame</li>
+        <li>Discuss team dynamics and application vision</li>
+        <li>Potential change in team</li>
       </ol>
     </td>
   </tr>
   <tr>
     <td><strong>Decision:</strong></td>
-    <td>Option 2, shift focus on Mobile App
+    <td>Option 2, Change in team
   </tr>
   <tr>
     <td><strong>Why:</strong></td>
-    <td>We decided to focus on creating a mobile app wireframe only, rather than designing both a mobile and desktop version, in order to better manage our time and workload. As a group, we are currently balancing multiple courses while also working full time, so narrowing our scope allows us to work more efficiently without sacrificing the quality of our design.
+    <td>After discussing our expectations for the team regarding vision, communication, and overall scope, Ellie Frost has stepped away from the project to pursue their own endeavors. This would leave the remainder of the team to consist of C. Kaye Dela Chica, Yuritzia Peraza, and Stormi Rhodes. 
+</td>
+  </tr>
+</table>
 
-<br> Per our meeting on 1/21/26, we agreed that focusing on a single platform enables us to produce a wireframe more quickly, which is important for keeping the overall project moving forward. A mobile-only wireframe still allows us to communicate the core functionality and user flow of the application, while avoiding the additional time and effort required to design and maintain two separate interfaces. </td>
+<br>
+<h3>D4:New Team and Project</h3>
+Context: With the transition to a new team/project, our new group wanted to discuss the new scope of our project 
+<p><strong>Date and Owner:</strong> Lock it Team, February 2, 2026</p>
+<table>
+  <tr>
+    <td><strong>Options:</strong></td>
+    <td>
+      <ol>
+        <li>Lock it - Closed, safe connections</li>
+        <li>Bond - built on trust</li>
+        <li>Anchor - Safe, smooth sailing</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Decision:</strong></td>
+    <td>Option 1: Lock it
+  </tr>
+  <tr>
+    <td><strong>Why:</strong></td>
+    <td> As a fresh start, the new Lock It team wanted to shift our focus toward a different goal. We wanted to create a more inclusive purpose by implementing a safety focus for all.
+</td>
   </tr>
 </table>

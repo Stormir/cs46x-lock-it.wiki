@@ -1,3 +1,10 @@
+1. [D1: Application Type](https://github.com/Stormir/cs46x-glimmr/wiki/Decision-log#d1-should-we-transition-our-application-to-a-mobile-application-or-remain-a-pwa-progressive-web-application)
+1. [D2: Prototypes](https://github.com/Stormir/cs46x-glimmr/wiki/Decision-log#d2-sprint-1-wireframes-mobile-vs-pwa-prototype-)
+1. [D3: Team Dynamics](https://github.com/Stormir/cs46x-glimmr/wiki/Decision-log#d3team-dynamic---the-next-steps)
+1. [D4: New Project](https://github.com/Stormir/cs46x-glimmr/wiki/Decision-log#d4new-team-and-project)
+
+***
+
 <h3>D1: Should we transition our application to a Mobile application or remain a PWA (Progressive Web Application)?</h3>
 <p><strong>Date and Owner:</strong> Glimmr Team, November 2025</p>
 

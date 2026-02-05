@@ -94,7 +94,7 @@ Context: With the transition to a new team/project, our new group wanted to disc
   </tr>
   <tr>
     <td><strong>Why:</strong></td>
-    <td> As a fresh start, the new Lock It team wanted to shift our focus toward a different goal. We wanted to create a more inclusive purpose by implementing a safety focus for all.
+    <td> As a fresh start, the new Lock It team wanted to shift our focus toward a different goal. We wanted to create a more inclusive purpose by implementing a safety focus for all. This will entail a new direction with updates soon to come
 </td>
   </tr>
 </table>

@@ -51,7 +51,7 @@ Who will be responsible for what on this team? Note that this can certainly chan
 | Yuritzia Peraza (YP) |  | YP |  | YP |  |  | YP |
 | Catherine Kaye Delachica (CKD) |  |  |  | CKD | CKD |  | CKD |
 
-## Winter 2026 
+## Winter 2026 (Jan)
 | Name   | Role | Technologies | Responsibilities |
 |--------|--------------------------|-------------------------|-----------------------------------------|
 | Kaye   | UI/UX designer | Figma | Designs UI, ensures UX goals are met |
@@ -59,6 +59,12 @@ Who will be responsible for what on this team? Note that this can certainly chan
 | Stormi | Business logic developer | TypeScript | Implements business logic, ensures front end and back end align | 
 | Yuri | API/database designer | Supabase | Designs and implements API/database |
 
+## Winter 2026 (Feb - Current)
+| Name   | Role | Technologies | Responsibilities |
+|--------|--------------------------|-------------------------|-----------------------------------------|
+| Kaye   | UI/UX designer and developer | Figma | Designs UI, ensures UX goals are met |
+| Stormi | Business logic developer | TypeScript | Implements business logic, ensures front end and back end align | 
+| Yuri | API/database designer | Supabase | Designs and implements API/database |
 
 
 # Coding Standards, Policy, and Review

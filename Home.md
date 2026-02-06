@@ -21,7 +21,6 @@ Lock It is a unique dating app designed to prioritize safety while helping users
 
 ## The Problem
 
-Today's dating apps are overshadowed by mistrust and bad first date stories. anxiety, . These kinds of issues have tainted the digital dating scene 
 ## Our Goal
 
 ## Meet the Team

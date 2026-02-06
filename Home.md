@@ -1,4 +1,4 @@
-[COMING SOON]
+[IMAGE COMING SOON]
 
 1. [Project Overview & Goals](#project-overview-and-goals)
 1. [Team Standards for Development](https://github.com/Stormir/cs46x-glimmr/wiki/Team-Standards-for-Development)
@@ -17,6 +17,7 @@
 
 
 ## What is Lock it? 
+Lock It is a unique dating app designed to prioritize safety while helping users form meaningful connections. Unlike other platforms, Lock It creates a secure space for individuals to make friends, find romantic partners, or even pursue casual encounters, all within a closed and protected environment. We focus on privacy and security, ensuring that users can engage with confidence, knowing their personal information and interactions are safeguarded. Whether you’re looking for something serious or just a fun, no-strings-attached experience, Lock It puts your safety first, giving you peace of mind while exploring new connections.
 
 ## The Problem
 

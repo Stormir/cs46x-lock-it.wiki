@@ -1,5 +1,4 @@
-<img width="366" height="157" alt="Image" src="https://github.com/user-attachments/assets/ab854c84-37ad-4976-9698-71543e496ed4" />
-
+[COMING SOON]
 
 1. [Project Overview & Goals](#project-overview-and-goals)
 1. [Team Standards for Development](https://github.com/Stormir/cs46x-glimmr/wiki/Team-Standards-for-Development)
@@ -18,7 +17,6 @@
 
 
 ## What is Lock it? 
-
 
 ## The Problem
 

@@ -36,6 +36,6 @@ Lock It is a unique dating app designed to prioritize safety while helping users
 
 
 ### Stormi Rhodes
-- email: 
-- github:
-- linkedIn:
+- email: stormi.rhodes@gmail.com
+- github: Stormir
+- linkedIn: link here

@@ -1,5 +1,3 @@
-[IMAGE COMING SOON]
-
 1. [Project Overview & Goals](#project-overview-and-goals)
 1. [Team Standards for Development](https://github.com/Stormir/cs46x-glimmr/wiki/Team-Standards-for-Development)
 1. [Scope & Requirements](https://github.com/Stormir/cs46x-glimmr/wiki/Scope-and-Requirements)

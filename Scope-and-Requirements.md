@@ -77,8 +77,8 @@
 
 ## Project Risks
 - User distrust if safety features are unclear or inconsistent
-- Scope creep from advanced features (AI, background checks)
-- Dependency on third-party services ( limits, free tier constraints)
+- Scope creep from advanced features (AI checks)
+- Dependency on third-party services (limits, free tier constraints)
 - Sensitive nature of data requiring strict privacy enforcement
 
 ## Testing

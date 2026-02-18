@@ -1,4 +1,5 @@
 1. [System Components](#system-components)
+1. [Main components](#Main-Components)
 1. [User Flow](#user-flow)
 
 ***

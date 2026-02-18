@@ -16,7 +16,7 @@
 - Account creation via email or phone number
 - Verification email confirmation
 - Guided onboarding/tutorial explaining expectations and safety tools
-- Login via email/phone (AI facial recognition as stretch goal)
+- Login via email/phone (AI facial recognition)
 
 ### Account Management
 - Profile creation and editing (photos, interests, preferences)

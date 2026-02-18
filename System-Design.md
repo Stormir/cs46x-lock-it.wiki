@@ -4,14 +4,11 @@
 ***
 
 # System Components
-Glimmr is intended to be implemented as both a PWA (Progressive Web Application) and Mobile application using a client back end model. The front end will handle all user interactions while back end services are provided by Supabase. Our system will be composed of several parts:
+Lock it Mobile application using a client back end model. The front end will handle all user interactions while back end services are provided by Supabase. Our system will be composed of several parts:
 - Frontend (Client)
 - Authentication & Authorization
 - Database
 - Media Storage
-
-<img width="825" height="477" alt="image" src="https://github.com/user-attachments/assets/8fe48a8c-eff0-4ab9-bde5-37a5316d5e61" />
-<br> Fig 2.User Story Map, Fall 2025
 
 ## Main Components
 

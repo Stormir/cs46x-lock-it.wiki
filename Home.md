@@ -26,7 +26,7 @@ Lock It's goal is to redesign online dating around proactive safety, transparenc
 ## Meet the Team
 ### Catherine Kaye Dela Chica
 - email: [kaye.delachica@gmail.com](mailto:kaye.delachica@gmail.com)
-- github: ckayed
+- github: [ckayed](https://github.com/ckayed)
 - linkedIn: link here
 
 ### Yuritzia Peraza

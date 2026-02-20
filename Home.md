@@ -22,20 +22,3 @@ Today's dating apps prioritize engagement, matching volume, and monetization ove
 
 ## Our Goal
 Lock It's goal is to redesign online dating around proactive safety, transparency, and user control. Instead of reacting to problems after they happen, you’re building protection directly into the experience: AI facial verification to reduce fake accounts, location sharing for trusted friends during dates, built-in safety resources, and chat protections like blurred explicit images to prevent unwanted exposure. Separating interaction channels (dating, friendship, hookups) also improves consent, clarity, and expectation alignment. At its core, we're solving the trust gap in modern dating by helping people connect while feeling grounded, informed, and protected. 
-
-## Meet the Team
-### Catherine Kaye Dela Chica
-- email: [kaye.delachica@gmail.com](mailto:kaye.delachica@gmail.com)
-- github: [ckayed](https://github.com/ckayed)
-- linkedIn: link here
-
-### Yuritzia Peraza
-- Email: perazaortega1979@gmail.com
-- github: perazay
-- linkedIn: www.linkedin.com/in/perazay
-
-
-### Stormi Rhodes
-- email: stormi.rhodes@gmail.com
-- github: Stormir
-- linkedIn: link here

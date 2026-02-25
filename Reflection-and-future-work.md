@@ -1,6 +1,7 @@
-#  Technical Debt & Future Work (Sprint 1)
+#  Technical Debt & Future Work
 
-Purpose
+## Sprint 1
+### Purpose
 -------
 This section documents intentional technical debt decisions made during Sprint 1.
 These choices were made to prioritize stability, safety, and delivery of core
@@ -8,7 +9,7 @@ These choices were made to prioritize stability, safety, and delivery of core
 
 Technical debt here is NOT accidental, it is meant to be tracked, justified, and revisited.
 
-A. Data Initialization Strategy
+### A. Data Initialization Strategy
 -------
 
 Decision (Sprint 1):
@@ -30,7 +31,7 @@ Future Change:
 - Trigger logic should be documented and tested as schema evolves.
 
 
-B. Email Updates
+### B. Email Updates
 -------
 
 Decision (Sprint 1):
@@ -54,7 +55,7 @@ Future Change:
 - Additional safeguards (recent login requirement, audit logs) may be added.
 
 
-C. Account Deletion Strategy
+### C. Account Deletion Strategy
 -------
 
 Decision (Sprint 1):
@@ -76,7 +77,7 @@ Future Change:
 - Support true GDPR-style permanent deletion.
 
 
-D. Deferred Features
+### D. Deferred Features
 -------
 
 Deferred in Sprint 1:

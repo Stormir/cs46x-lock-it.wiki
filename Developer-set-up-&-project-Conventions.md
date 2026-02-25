@@ -1,7 +1,7 @@
 ## Required Technology
 - Operating Systems: Windows 10/11, macOS
-- Packages: npm, pip
-- Language(s): node.js, Python, HTML
+- Packages: npm, pip, scoop, deno
+- Language(s): node.js, Python, HTML, typescript
 
 ## Obtaining the code
 Clone the repository

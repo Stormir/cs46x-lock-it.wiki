@@ -63,6 +63,10 @@
 - Technology: Supabase 
 - Requirements: Data integrity, Row-Level Security (RLS), minimal retention
 
+### AI / Biometric Verification Service
+- Technology: CompreFace (Self-hosted Face Recognition API)
+- Responsibility: Facial verification, Supporting moderation workflows for suspicious users
+
 
 ## Key System Requirements & Metrics
 

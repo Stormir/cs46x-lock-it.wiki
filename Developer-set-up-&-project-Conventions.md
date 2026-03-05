@@ -5,8 +5,8 @@
 
 ## Obtaining the code
 Clone the repository
-> git clone https://github.com/frostel-osu/cs46x-glimmr.git
-> <br>cd cs46x-glimmr
+> git clone https://github.com/Stormir/cs46x-lock-it.git
+> <br>cd cs46x-lock-it
 
 Contributors should create a contributor branch
 > git checkout -b feature/your-feature-name

@@ -1,4 +1,15 @@
 ## User Experience
+1. [Q1: Separate Channels for Dating and Hookups](#q1-how-will-separate-channels-for-dating-and-hookups-work)
+1. [Q2: Sharing Location With Trusted Contacts](#q2-how-do-users-share-location-to-trusted-contacts)
+
+## Development
+1. [Q1: Detecting Inappropriate Images](#q1-how-will-the-app-detect-inappropriate-images)
+1. [Q2: Image Verification Process](#q2-how-will-image-verification-work)
+1. [Q3: Search Algorithm](#q3-how-does-your-search-algorithm-work)
+
+***
+
+## User Experience
 
 ### Q1 How will separate channels for dating and hookups work?
 Users will have the option to create different profiles for different purposes. Rather than having to sift through hundreds of profiles filled with users whose intentions may not align with their own, they will only be shown users who opt in to the same channels. At this time, we plan to support dating and hookups. We may add a channel for finding friends if interest warrants it. The dating channel will focus on romantic relationships, and the hookup channel will focus on casual sexual relationships (e.g., friends with benefits). The friend channel, if implemented, will focus on platonic relationships. Channels and profiles will be completely independent.

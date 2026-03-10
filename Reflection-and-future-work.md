@@ -1,8 +1,8 @@
 #  Technical Debt & Future Work
 
 ## Sprint 1
-### Purpose
 -------
+### Purpose
 This section documents intentional technical debt decisions made during Sprint 1.
 These choices were made to prioritize stability, safety, and delivery of core
 “Manage Account” functionality while avoiding premature complexity.
@@ -10,8 +10,6 @@ These choices were made to prioritize stability, safety, and delivery of core
 Technical debt here is NOT accidental, it is meant to be tracked, justified, and revisited.
 
 ### A. Data Initialization Strategy
--------
-
 Decision (Sprint 1):
 - Use a DATABASE TRIGGER to create default rows for new users.
 
@@ -32,8 +30,6 @@ Future Change:
 
 
 ### B. Email Updates
--------
-
 Decision (Sprint 1):
 - Allow users to update their email using Supabase Auth.
 - Reuse existing email verification messaging and flows.
@@ -56,8 +52,6 @@ Future Change:
 
 
 ### C. Account Deletion Strategy
--------
-
 Decision (Sprint 1):
 - Use SOFT DELETE for account deletion.
 - Mark accounts as deleted with a timestamp and sign the user out.
@@ -78,8 +72,6 @@ Future Change:
 
 
 ### D. Deferred Features
--------
-
 Deferred in Sprint 1:
 - Photo ID verification
 - Background check
@@ -96,8 +88,8 @@ Future Change:
 - Replace simple toggles with more granular preference models.
 
 ## Sprint 3
-## AI Verification Direction: YOLOv5 vs CompreFace
 -------
+## AI Verification Direction: YOLOv5 vs CompreFace
 ### Decision Context 
 During Sprint 2, we evaluated two AI approaches for identity verification: 
 - YOLOv5 (object detection model)
@@ -105,11 +97,9 @@ During Sprint 2, we evaluated two AI approaches for identity verification:
 
 This decision directly impacts one of LockIt's main objectives: Lockit prioritizes security before account creation by verifying that a real person matches a valid government ID.
 
--------
 
 ### Main Objective of LockIt (AI Verification)
 Before allowing a user to fully register, we want the system to:
-
 1. Upload a valid form of identification: 
 - Drivers License
 - Passport 
@@ -120,17 +110,12 @@ Before allowing a user to fully register, we want the system to:
 5. Confirm the person matches the ID 
 
 This prevents:
-
 - Fake Identities 
 - Multiple accounts under different names 
 - Catfishing with fake IDs
-
 Security must happen before account creation, not after. This is a shift from Glimmr, where verification happened after profile creation.
 
--------
-
 ### Evaluation: YOLOv5
-
 ### What YOLOv5 is Good At
 YOLOv5 specializes in:
 - Object detection

@@ -12,11 +12,15 @@
 
 ## Obtaining the code
 Clone the repository
-> git clone https://github.com/Stormir/cs46x-lock-it.git
-> <br>cd cs46x-lock-it
+```ruby
+git clone https://github.com/Stormir/cs46x-lock-it.git
+cd cs46x-lock-it
+```
 
 Contributors should create a contributor branch
-> git checkout -b feature/your-feature-name
+```ruby
+git checkout -b feature/your-feature-name
+```
 
 ## Setting up your Environment
 COMING SOON 

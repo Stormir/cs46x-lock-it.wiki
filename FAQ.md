@@ -7,7 +7,7 @@ Users will have the option to create different profiles for different purposes. 
 Users can add trusted contacts via a setting in the app. When going on dates, they can share their location with the click of a button to let their trusted contacts know where they are. Trusted contacts will have access to live location tracking, including basic information regarding the other user (i.e., name and photo). Users may also opt in to a notification during their date that will prompt them to send a live confirmation on how their date is going.
 
 <img width="611" height="312" alt="Image" src="https://github.com/user-attachments/assets/9a192020-2e00-41f3-8cde-962dd8b358b2" />
-<br>Figure 1. Glimmr UI mock for trusted contact notification. Created by C. Kaye Dela Chica
+<br>Figure 1. Glimmr (former name) UI mock for trusted contact notification. Created by C. Kaye Dela Chica
 
 ## Development
 

@@ -1,14 +1,9 @@
-1. [Required Technology](#Required-Technology)
-1. [Obtaining the code](https://github.com/Stormir/cs46x-glimmr/wiki/Team-Standards-for-Development)
-1. [Scope & Requirements](https://github.com/Stormir/cs46x-glimmr/wiki/Scope-and-Requirements)
-1. [System Design](https://github.com/Stormir/cs46x-glimmr/wiki/System-Design)
-1. [Developer set up & project Conventions](https://github.com/Stormir/cs46x-glimmr/wiki/Developer-set-up-&-project-Conventions)
-1. [Decision log](https://github.com/Stormir/cs46x-glimmr/wiki/Decision-log)
-1. [Release Plan & Notes](https://github.com/Stormir/cs46x-glimmr/wiki/Release-Plan-&-Notes)
-1. [User Guide](https://github.com/Stormir/cs46x-glimmr/wiki/User-Guide)
-1. [Reflection and future work](https://github.com/Stormir/cs46x-glimmr/wiki/Reflection-and-future-work)
-1. [FAQ](https://github.com/Stormir/cs46x-glimmr/wiki/FAQ)
-
+1. [Required Technology](#required-technology)
+2. [Obtaining the Code](#obtaining-the-code)
+3. [Setting up your Environment](#setting-up-your-environment)
+4. [Expected Repository Setup](#expected-repository-setup)
+5. [How to Run the Project](#how-to-run-the-project)
+***
 
 ## Required Technology
 - Operating Systems: Windows 10/11, macOS

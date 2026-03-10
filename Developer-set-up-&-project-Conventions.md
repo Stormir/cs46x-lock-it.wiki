@@ -75,61 +75,41 @@ cs46x-lock-it
 └── README.md
 ```
 ### Step 4: Open the Project in Your IDE
-
 Open the `cs46x-lock-it` folder using your preferred IDE (scuh as VS Code**).
----
 
-### Step 5: Verify the Active Branch
-
+### Step 5: Verify the Branch
 Run the following command in the terminal:
-
-```bash
+```ruby
 git status
 ```
-
 Confirm the current branch is:
-
-```
+```ruby
 feature/auth-compreface
 ```
 
----
-
 ### Step 6: Install Dependencies
-
 Install all required project dependencies:
-
-```bash
+```ruby
 npm install
 ```
-
----
-
 ### Step 7: Start the Development Server
-
 Start the Vite development server:
 
-```bash
+```ruby
 npm run dev
 ```
 
----
-
 ### Step 8: Open the Application
-
-After the server starts, a local URL will appear in the terminal, typically:
-
+After the server starts, a local URL will appear in the terminal, typically something like:
+```ruby
+http://localhost:####
 ```
-http://localhost:5173
-```
-
 Open the URL in your browser to view the application.
 
----
 
 ### Quick Setup (Summary)
 
-```bash
+```ruby
 git clone https://github.com/Stormir/cs46x-lock-it.git
 cd cs46x-lock-it
 git checkout -b feature/auth-compreface origin/feature/auth-compreface
@@ -141,28 +121,12 @@ npm run dev
 
 ### Troubleshooting
 
-**Node version issues**
-
+**Node version issues?**:
 Ensure you are running Node 18 or newer:
-
-```bash
+```ruby
 node -v
 ```
 
----
-
-**Missing environment variables**
-
-If the application fails to run, verify the `.env` file is located in the **root project directory**.
-
----
-
-**Dependency errors**
-
-If dependencies fail to install:
-
-```bash
-rm -rf node_modules
-npm install
-```
+**Missing environment variables?**:
+If the application fails to run, verify the `.env` file is located in the root project directory
 

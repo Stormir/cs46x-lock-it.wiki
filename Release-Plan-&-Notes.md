@@ -53,7 +53,7 @@ This milestone focuses on completing the core functionality of the Lock It appli
   - Settings page (placeholder)
   - Bottom navigation bar and hamburger menu
 - Implement matching experience:
-  - Swipe system (Like, Skip, Super Like “Locket”)
+  - Swipe system (Go back, Like, Skip, Super Like)
   - Store interactions in database
   - Detect mutual matches
   - Display matches on a basic matches page

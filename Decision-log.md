@@ -2,7 +2,7 @@
 1. [D2: Prototypes](https://github.com/Stormir/cs46x-glimmr/wiki/Decision-log#d2-sprint-1-wireframes-mobile-vs-pwa-prototype-)
 1. [D3: Team Dynamics](https://github.com/Stormir/cs46x-glimmr/wiki/Decision-log#d3team-dynamic---the-next-steps)
 1. [D4: New Project and Team](https://github.com/Stormir/cs46x-glimmr/wiki/Decision-log#d4new-team-and-project)
-
+1. [D5: Halting AI Verification](https://github.com/Stormir/cs46x-glimmr/wiki/Decision-log#d5-halting-ai-verification)
 ***
 
 <h3>D1: Should we transition our application to a Mobile application or remain a PWA (Progressive Web Application)?</h3>
@@ -105,3 +105,9 @@ Context: With the transition to a new team/project, our new group wanted to disc
 </td>
   </tr>
 </table>
+
+<br> <h3>D5: Halting AI Verification</h3> <p><strong>Date and Owner:</strong> Lock It Team, April 4, 2026</p> <table> <tr> <td><strong>Options:</strong></td> <td> <ol> <li>Push through and continue development</li> <li>Stop if it does not work</li> <li>Attempt to run and test locally</li> </ol> </td> </tr> <tr> <td><strong>Decision:</strong></td> <td>Option 2, stop if it does not work</td> </tr> <tr> <td><strong>Why:</strong></td> <td> The team has spent a significant amount of time attempting to implement AI facial verification, encountering ongoing challenges related to both connectivity and coding. Given the limited time remaining in the term, we decided it was more valuable to shift focus toward completing other core features at a surface level rather than continuing to invest time into a single complex component.
+  <br><br>
+  By pausing work on AI verification, the team can ensure broader progress across the application and deliver a more complete overall product within the project timeline. Future iterations of the project may revisit and refine this feature when more time and resources are available.
+</td>
+</tr> </table>

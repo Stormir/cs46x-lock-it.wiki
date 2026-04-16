@@ -41,3 +41,62 @@ Lock it has began official development to implement a functioning UI for:
 Our team has successfully connected the CompreFace AI verification service to Supabase. The implemented Edge Functions are now communicating correctly between the two systems. To confirm full functionality, the team will create test profiles with image uploads to verify that the system successfully performs identity verification using a live image.
   
 ***
+## Spring Term 2026
+### Milestone 1
+This milestone focuses on completing the core functionality of the Lock It application by implementing a full user flow from authentication to matching. The team will:
+- Complete user authentication flow:
+  - Sign up, login, and forgot password/reset
+  - Ensure user data is stored correctly in Supabase
+- Build core navigation and UI structure:
+  - Home (swipe page)
+  - Matches page (basic)
+  - Settings page (placeholder)
+  - Bottom navigation bar and hamburger menu
+- Implement matching experience:
+  - Swipe system (Like, Skip, Super Like “Locket”)
+  - Store interactions in database
+  - Detect mutual matches
+  - Display matches on a basic matches page
+
+<br>This milestone ensures that users can move from account creation to interaction and matching, forming the foundation of the application.
+
+### Milestone 2
+This milestone focuses on implementing and testing AI-based facial verification using CompreFace and AWS. The team worked on:
+- Deploying CompreFace remotely using AWS
+- Connecting CompreFace with Supabase (image storage + API flow)
+- Building the verification pipeline:
+  - Capture/upload image
+  - Send to CompreFace
+  - Receive verification result
+- Implementing Edge Functions for:
+  - Image upload
+  - API communication
+  - Returning verification results
+- Debugging:
+  - API routes
+  - Environment variables (keys, secrets)
+  - Connection issues across environments
+
+<br>While partial integration was achieved, the system faced ongoing challenges with reliability and connectivity.
+
+### Milestone 3
+Following continued challenges with AI verification, the team made the decision to pause further development of this feature (see D5) in order to prioritize overall project completion.
+
+<br>This milestone focuses on:
+- Stabilizing core features:
+  - Ensuring swipe system works correctly
+  - Verifying match detection and display
+  - Fixing database-related issues
+- Expanding safety features:
+  - Reporting system for unsafe users/experiences
+  - Initial groundwork for trusted contacts
+- Improving user experience:
+  - Refining UI for swipe and matches pages
+  - Ensuring smooth navigation between pages
+- Maintaining team progress:
+  - Updating Wiki documentation
+  - Keeping project task board up to date
+
+<br>This milestone ensures the team delivers a complete and functional application within the given timeframe, even if advanced features like AI verification are deferred for future iterations.
+
+***

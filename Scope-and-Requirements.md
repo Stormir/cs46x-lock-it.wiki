@@ -43,6 +43,21 @@
   - Name/photo sharing
   - Optional live updates during dates
 
+### Camera Capture & Facial Verification
+- Real-time camera access using browser MediaDevices API
+- Capture still images for profile creation and verification
+- Integration with MediaPipe Tasks Vision for face detection
+- Pre-validation to ensure:
+  - A real human face is present
+  - Face is centered and clearly visible
+- Supports biometric verification pipeline with backend (CompreFace)
+- Prevents spoofing via:
+  - Multiple frame checks
+  - Liveness heuristics (stretch goal)
+- Secure handling of captured media:
+  - Temporary in-memory processing before upload
+  - Uploaded only after user consent
+
 ### Support & Feedback
 - Access to dating safety resources
 - In-app reporting for harassment or misconduct
@@ -67,6 +82,11 @@
 - Technology: CompreFace (Self-hosted Face Recognition API)
 - Responsibility: Facial verification, Supporting moderation workflows for suspicious users
 
+### Media Processing Pipeline
+- Client captures image → runs MediaPipe face detection
+- Valid image sent securely to backend
+- Backend forwards to CompreFace for verification
+- Result stored with user verification status
 
 ## Key System Requirements & Metrics
 

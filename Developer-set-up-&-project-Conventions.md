@@ -23,7 +23,20 @@ git checkout -b feature/your-feature-name
 ```
 
 ## Setting up your Environment
-COMING SOON 
+This section covers configuration only (not running the project).
+
+### Environment Variables
+This project requires a .env file for secure configuration. Request the .env file from a project maintainer
+
+Place it in the root directory (same level as package.json)
+Example:
+```ruby
+cs46x-lock-it/
+├── .env
+├── package.json
+├── src/
+```
+Do NOT commit .env files to the repository.
 
 ## Expected Repository Setup
 COMING SOON

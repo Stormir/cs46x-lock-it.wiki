@@ -1,12 +1,12 @@
 # Technical Debt & Future Work
 
 ## Guide
-1. [Sprint 1 Overview](#sprint-1)
+1. [Sprint 1 Overview](#sprint-1-overview)
 2. [Data Initialization Strategy](#a-data-initialization-strategy)
 3. [Email Updates](#b-email-updates)
 4. [Account Deletion Strategy](#c-account-deletion-strategy)
 5. [Deferred Features](#d-deferred-features)
-6. [Sprint 2: AI Verification Direction](#sprint-2)
+6. [Sprint 2: AI Verification Direction](#sprint-2-ai-verification-direction)
 7. [Evaluation: YOLOv5](#evaluation-yolov5)
 8. [Evaluation: CompreFace](#evaluation-compreface)
 9. [Sprint 2 Decision](#sprint-2-decision)
@@ -15,267 +15,284 @@
 
 ---
 
-# Sprint 1
+# Fall Term 2024
 
-## Purpose
-This section documents **intentional technical debt decisions made during Sprint 1.** These choices were made to prioritize **stability, safety, and delivery of core “Manage Account” functionality** while avoiding premature complexity. Technical debt here is **not accidental** — it is tracked, justified, and meant to be revisited later.
+## Sprint 1 Overview
+
+### Purpose
+This section documents **intentional technical debt decisions made during Sprint 1.** These choices were made to prioritize **stability, safety, and delivery of core “Manage Account” functionality** while avoiding premature complexity.  
+
+Technical debt here is **not accidental** — it is tracked, justified, and meant to be revisited later.
 
 ---
 
 ## A. Data Initialization Strategy
-**Decision (Sprint 1):**
+
+### Decision (Sprint 1)
 Use a **database trigger** to create default rows for new users.
 
 ### Why
-- Guarantees required rows (`accounts`, `notification_prefs`, `verification_status`) exist.
-- Prevents missing-row bugs and frontend race conditions.
-- Avoids scattering “create row if missing” logic throughout the codebase.
+- Guarantees required rows (`accounts`, `notification_prefs`, `verification_status`) exist  
+- Prevents missing-row bugs and frontend race conditions  
+- Avoids scattering “create row if missing” logic throughout the codebase  
 
 ### Tradeoff / Technical Debt
-- Adds database-level logic developers must understand.
-- Triggers can be harder to debug than client-side logic.
+- Adds database-level logic developers must understand  
+- Triggers can be harder to debug than client-side logic  
 
 ### Future Change
-- Could be replaced with backend services or server APIs.
-- Trigger logic should be documented and tested as the schema evolves.
+- Could be replaced with backend services or server APIs  
+- Trigger logic should be documented and tested as the schema evolves  
 
 ---
 
 ## B. Email Updates
-**Decision (Sprint 1):**
-- Allow users to update email using **Supabase Auth**
-- Reuse verification messaging
-- Restrict unverified users to **settings-only access**
+
+### Decision (Sprint 1)
+- Allow users to update email using **Supabase Auth**  
+- Reuse verification messaging  
+- Restrict unverified users to **settings-only access**  
 
 ### Why
-- Email management is a core user account feature.
-- Verification already exists during signup.
-- Avoids postponing an essential feature.
+- Email management is a core user account feature  
+- Verification already exists during signup  
+- Avoids postponing an essential feature  
 
 ### Tradeoff / Technical Debt
-- Additional UI states (pending verification)
-- Requires careful routing and messaging
+- Additional UI states (pending verification)  
+- Requires careful routing and messaging  
 
 ### Future Change
 - Verification may integrate with:
-  - Photo ID verification
-  - Background checks
+  - Photo ID verification  
+  - Background checks  
 - Additional safeguards may include:
-  - Recent login requirements
-  - Audit logs
+  - Recent login requirements  
+  - Audit logs  
 
 ---
 
 ## C. Account Deletion Strategy
-**Decision (Sprint 1):**
-Use **soft delete** for account deletion.
+
+### Decision (Sprint 1)
+Use **soft delete** for account deletion.  
 Accounts are marked deleted with a timestamp and the user is signed out.
 
 ### Why
-- Prevents irreversible data loss during early development.
-- Avoids complex cascading deletes.
-- Safer for testing environments.
+- Prevents irreversible data loss during early development  
+- Avoids complex cascading deletes  
+- Safer for testing environments  
 
 ### Tradeoff / Technical Debt
-- Deleted data still exists in the database.
-- Requires consistent filtering and RLS enforcement.
+- Deleted data still exists in the database  
+- Requires consistent filtering and RLS enforcement  
 
 ### Future Change
-- Scheduled **hard-delete cleanup jobs**
-- **Grace period recovery**
-- **GDPR-style permanent deletion**
+- Scheduled **hard-delete cleanup jobs**  
+- **Grace period recovery**  
+- **GDPR-style permanent deletion**  
 
 ---
 
 ## D. Deferred Features
+
 Deferred in Sprint 1:
-- Photo ID verification
-- Background checks
-- Subscription management
-- Push notification delivery
+- Photo ID verification  
+- Background checks  
+- Subscription management  
+- Push notification delivery  
 
 ### Why
 These features require additional:
-- Services
-- Workflows
-- Policies
+- Services  
+- Workflows  
+- Policies  
 
 Stubbing them allows UI and data models to stabilize early.
 
 ### Future Change
-- Verification pipelines with admin review
-- Push notification infrastructure
-- Expanded notification preference systems
+- Verification pipelines with admin review  
+- Push notification infrastructure  
+- Expanded notification preference systems  
 
 ---
-# Sprint 2
 
-## AI Verification Direction: YOLOv5 vs CompreFace
+# Winter Term 2024
+
+## Sprint 1: AI Verification Direction
+
 ### Decision Context
-During Sprint 2 we evaluated two AI approaches:
+During Winter term, we had a member leave the group resulting a shift in vision. With this shift, we decided to move toward a safety centered app utilizing AI facial verification. Within this sprint, we evaluated two AI approaches:
 
-- **YOLOv5** — object detection model
-- **CompreFace** — facial recognition system
+- **YOLOv5** — object detection model  
+- **CompreFace** — facial recognition system  
+
 This decision impacts one of LockIt's primary objectives:
+
 > **Security before account creation**
 
 Users must be verified before being allowed to create an account.
+
 ---
 
 ## Main Objective of LockIt (AI Verification)
-Before allowing a user to register, the system must:
-1. Upload a valid ID
-   - Driver's License
-   - Passport
-   - School ID
-2. Confirm the uploaded document is an ID
-3. Take a **live selfie**
-4. Compare the selfie to the face on the ID
-5. Confirm both belong to the same person
 
-### This prevents
-- Fake identities
-- Multiple accounts
-- Catfishing
+Before allowing a user to register, the system must:
+1. Upload a valid ID  
+   - Driver's License  
+   - Passport  
+   - School ID  
+2. Confirm the uploaded document is an ID  
+3. Take a **live selfie**  
+4. Compare the selfie to the face on the ID  
+5. Confirm both belong to the same person  
+
+### This Prevents
+- Fake identities  
+- Multiple accounts  
+- Catfishing  
+
 This represents a shift from **Glimmr**, where verification happened after account creation.
 
 ---
 
 ## Evaluation: YOLOv5
-### What YOLOv5 Is Good At
 
+### What YOLOv5 Is Good At
 YOLOv5 specializes in:
-- Object detection
-- Real-time image recognition
-- Identifying image categories
+- Object detection  
+- Real-time image recognition  
+- Identifying image categories  
 
 Examples:
-- Person
-- ID-shaped object
-- Documents
+- Person  
+- ID-shaped object  
+- Documents  
 
 ### Potential LockIt Use
 Detect whether an image contains:
-- A person
-- An ID card
-- A document
+- A person  
+- An ID card  
+- A document  
 
-This conirms:
+This confirms:
 > "This image likely contains an ID."
-
----
 
 ### Limitations for LockIt
 YOLOv5 **cannot**:
-- Verify if the ID is legitimate
-- Confirm the ID belongs to the user
-- Compare facial features
-- Prevent fake IDs
-Detecting an ID object **does not verify identity**, which is a major limitation for our security-first goal.
+- Verify if the ID is legitimate  
+- Confirm the ID belongs to the user  
+- Compare facial features  
+- Prevent fake IDs  
+
+Detecting an ID object **does not verify identity**, which is a major limitation for a security-first system.
 
 ---
 
 ## Evaluation: CompreFace
-### What CompreFace Is Good At
 
+### What CompreFace Is Good At
 CompreFace specializes in:
-- Facial recognition
-- Face-to-face comparison
-- Similarity scoring
-- Identifying whether two images contain the same person
+- Facial recognition  
+- Face-to-face comparison  
+- Similarity scoring  
+- Identifying whether two images contain the same person  
 
 This directly supports:
-- Comparing the **selfie face**
-- Comparing the **ID face**
-- Confirming both belong to the same person
-
----
+- Comparing the **selfie face**  
+- Comparing the **ID face**  
+- Confirming both belong to the same person  
 
 ### What CompreFace Requires
 Based on prior research:
-- Must run via **Docker**
-- Requires local or cloud deployment
-- Backend must connect to the CompreFace API
-- Images are uploaded → analyzed → similarity score returned
+- Must run via **Docker**  
+- Requires local or cloud deployment  
+- Backend must connect to the CompreFace API  
+- Images are uploaded → analyzed → similarity score returned  
 
 Infrastructure requirements:
-- Docker setup
-- Backend API integration
-- Secure image storage
-- Temporary storage for verification images
+- Docker setup  
+- Backend API integration  
+- Secure image storage  
+- Temporary storage for verification images  
 
 ---
 
 ## Sprint 2 Decision
+
 We leaned toward **CompreFace** because:
-- It directly supports **face comparison**
-- Aligns with **ID + selfie verification**
-- Provides measurable similarity scores
-- Strengthens security before account activation
+- It directly supports **face comparison**  
+- Aligns with **ID + selfie verification**  
+- Provides measurable similarity scores  
+- Strengthens security before account activation  
 
 YOLOv5 may still be useful for:
-- Detecting the presence of ID documents
-- Additional safety features later
+- Detecting the presence of ID documents  
+- Additional safety features later  
+
 However, **YOLOv5 alone does not satisfy identity verification requirements.**
 
 ---
-# Technical Debt Identified
+
+## Technical Debt Identified
+
 Even though we selected CompreFace directionally, several questions remain.
 
----
-
-## 1. ID Validation Gap
+### 1. ID Validation Gap
 CompreFace verifies **faces**, not **ID authenticity**.
+
 Future possibilities:
-- OCR integration
-- Third-party ID verification APIs
-- Government document verification services
+- OCR integration  
+- Third-party ID verification APIs  
+- Government document verification services  
 
 ---
 
-## 2. Pre-Registration Verification Complexity
+### 2. Pre-Registration Verification Complexity
 Verification before account creation introduces:
-- Temporary user states
-- Partial account scenarios
-- Image storage before user activation
-- Cleanup logic for failed verification
+- Temporary user states  
+- Partial account scenarios  
+- Image storage before user activation  
+- Cleanup logic for failed verification  
 
 These require additional **schema planning**.
 
 ---
 
-## 3. Docker Deployment & Infrastructure
+### 3. Docker Deployment & Infrastructure
 CompreFace requires:
-- Docker containers
-- Container orchestration
-- Secure backend routing
+- Docker containers  
+- Container orchestration  
+- Secure backend routing  
 
 This increases infrastructure complexity and DevOps requirements.
 
 ---
 
-## 4. Performance & Scaling Risk
+### 4. Performance & Scaling Risk
 Facial comparison is:
-- Computationally heavy
-- Potentially slower during registration
+- Computationally heavy  
+- Potentially slower during registration  
 
 Future work includes:
-- Concurrency testing
-- Performance benchmarking
-- Scaling strategies
+- Concurrency testing  
+- Performance benchmarking  
+- Scaling strategies  
 
 ---
 
-# Summary
+## Summary
+
 - **YOLOv5**
-  - Strong object detection
-  - Weak identity verification
+  - Strong object detection  
+  - Weak identity verification  
+
 - **CompreFace**
-  - Strong facial comparison
-  - Aligns with LockIt's security goals
-**Final Direction**
+  - Strong facial comparison  
+  - Aligns with LockIt's security goals  
 
+### Final Direction
 LockIt will pursue **CompreFace integration for registration verification.**
-Remaining technical debt:
 
+### Remaining Technical Debt
 > **ID authenticity validation is not yet solved.**

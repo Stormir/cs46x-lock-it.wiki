@@ -1,12 +1,12 @@
 # Technical Debt & Future Work
 
 ## Guide
-1. [Sprint 1 Overview](#sprint-1-overview)
+1. [Fall Term 2024 Overview](#fall-term-2024-overview)
 2. [Data Initialization Strategy](#a-data-initialization-strategy)
 3. [Email Updates](#b-email-updates)
 4. [Account Deletion Strategy](#c-account-deletion-strategy)
 5. [Deferred Features](#d-deferred-features)
-6. [Sprint 2: AI Verification Direction](#sprint-2-ai-verification-direction)
+6. [Winter Term 2024: AI Verification Direction](#winter-term-2024-ai-verification-direction)
 7. [Evaluation: YOLOv5](#evaluation-yolov5)
 8. [Evaluation: CompreFace](#evaluation-compreface)
 9. [Sprint 2 Decision](#sprint-2-decision)
@@ -17,7 +17,7 @@
 
 # Fall Term 2024
 
-## Sprint 1 Overview
+## Fall Term 2024 Overview
 
 ### Purpose
 This section documents **intentional technical debt decisions made during Sprint 1.** These choices were made to prioritize **stability, safety, and delivery of core “Manage Account” functionality** while avoiding premature complexity.  
@@ -119,10 +119,12 @@ Stubbing them allows UI and data models to stabilize early.
 
 # Winter Term 2024
 
-## Sprint 1: AI Verification Direction
+## Winter Term 2024: AI Verification Direction
 
 ### Decision Context
-During Winter term, we had a member leave the group resulting a shift in vision. With this shift, we decided to move toward a safety centered app utilizing AI facial verification. Within this sprint, we evaluated two AI approaches:
+During Winter term, a team member departure caused a shift in project direction. The team pivoted toward a **safety-centered application utilizing AI facial verification**.  
+
+Within this sprint, we evaluated two AI approaches:
 
 - **YOLOv5** — object detection model  
 - **CompreFace** — facial recognition system  

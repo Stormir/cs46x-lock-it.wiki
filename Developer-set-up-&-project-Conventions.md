@@ -42,7 +42,7 @@ Do NOT commit .env files to the repository.
 COMING SOON
 
 ## How to Run the Project
-### Locally ran UI (as of March 2010)
+### Locally ran UI (as of March 2026)
 Stormi’s user interface is built using **React** and **Vite**. Follow the steps below to set up and run the application locally.
 ### Prerequisites
 

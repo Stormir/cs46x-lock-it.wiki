@@ -12,7 +12,7 @@
 9. [Sprint 2 Decision](#sprint-2-decision)
 10. [Technical Debt Identified](#technical-debt-identified)
 11. [Summary](#summary)
-
+12. [Spring Term 2026: Sprint 2 Summary](#spring-term-2026-sprint-2-summary)
 ---
 
 # Fall Term 2024
@@ -298,3 +298,76 @@ LockIt will pursue **CompreFace integration for registration verification.**
 
 ### Remaining Technical Debt
 > **ID authenticity validation is not yet solved.**
+
+---
+
+# Spring Term 2026
+
+## Spring Term 2026: Sprint 2 Summary
+
+### Overview
+Sprint 2 focused on prioritizing core functionality under strict time constraints (less than three weeks remaining). The team aligned on completing essential features that support LockIt’s primary goal of **user safety**, while deferring more complex or non-critical functionality.
+
+---
+
+### Key Focus Areas
+- Core navigation and page structure
+- Profile and authentication flow stability
+- AI verification improvements (camera + performance)
+- Location sharing (initial implementation)
+
+---
+
+### Location Sharing Direction
+Location sharing was identified as a critical safety feature. The goal for this sprint was to implement a **basic, reliable version** that allows users to share their live location with trusted users.
+
+Due to time constraints, the team prioritized:
+- Enabling live location viewing
+- Ensuring compatibility across devices
+- Establishing a foundation for future expansion :contentReference[oaicite:0]{index=0}  
+
+More advanced functionality such as:
+- Push notifications  
+- Time-based sharing  
+- Full date tracking  
+
+was intentionally deferred.
+
+---
+
+### Tradeoffs & Constraints
+- Messaging features were paused to prioritize safety features  
+- Location sharing scope was reduced to core functionality  
+- Some UI components were implemented as placeholders  
+- Performance issues (e.g., camera verification delays) still require optimization  
+
+---
+
+### Progress Made
+- Camera functionality successfully implemented and merged  
+- Profile system connected to Supabase with RLS policies  
+- Navigation structure (Home, Matches, Settings) established  
+- Initial UI/UX wireframes for location tracking and date tracking created  
+- Database groundwork for matching and interactions started  
+
+---
+
+### Technical Debt Introduced
+- Simplified location sharing without full feature set  
+- Incomplete trusted contact and date tracking logic  
+- Limited performance optimization for AI verification  
+- Deferred messaging and notification systems  
+
+---
+
+### Next Steps / Future Work
+- Expand location sharing (notifications, time limits, permissions)  
+- Complete trusted contact workflows  
+- Improve AI verification speed and reliability  
+- Resume messaging system implementation  
+- Replace placeholder UI components with full features  
+
+---
+
+### Summary
+Sprint 2 emphasized **delivering core safety functionality over feature completeness**. By narrowing scope, the team ensured meaningful progress while accepting technical debt in advanced features to be addressed in future iterations.

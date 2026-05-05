@@ -3,6 +3,7 @@
 1. [D3: Team Dynamics](https://github.com/Stormir/cs46x-glimmr/wiki/Decision-log#d3team-dynamic---the-next-steps)
 1. [D4: New Project and Team](https://github.com/Stormir/cs46x-glimmr/wiki/Decision-log#d4new-team-and-project)
 1. [D5: Halting AI Verification](https://github.com/Stormir/cs46x-glimmr/wiki/Decision-log#d5-halting-ai-verification)
+1. [D6: Direction of Location Tracking](https://github.com/Stormir/cs46x-glimmr/wiki/Decision-log#d6-direction-of-location-tracking)
 ***
 
 <h3>D1: Should we transition our application to a Mobile application or remain a PWA (Progressive Web Application)?</h3>
@@ -111,3 +112,5 @@ Context: With the transition to a new team/project, our new group wanted to disc
   By pausing work on AI verification, the team can ensure broader progress across the application and deliver a more complete overall product within the project timeline. Future iterations of the project may revisit and refine this feature when more time and resources are available.
 </td>
 </tr> </table>
+
+<h3>D6: Direction of Location Tracking</h3> <p><strong>Date and Owner:</strong> Lock-It Team, May 4, 2026</p> <table> <tr> <td><strong>Options:</strong></td> <td> <ol> <li>Complete all planned location features</li> <li>Narrow down functionality</li> <li>Pause (stump) development</li> </ol> </td> </tr> <tr> <td><strong>Decision:</strong></td> <td>Option 2: Narrow down functionality</td> </tr> <tr> <td><strong>Why:</strong></td> <td> Due to current time constraints (approximately 2–3 weeks remaining), the team decided to prioritize core functionality over full feature completion. While the original plan included advanced features such as sharing locations between users, push notifications, and time-based location sharing, these were determined to be too extensive for the remaining timeline. <br><br> As a result, the team will focus on implementing basic location sharing that is compatible across devices. This approach ensures that a functional and reliable feature is delivered while maintaining progress on the overall project. </td> </tr> </table>
